@@ -319,6 +319,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) ![★](https://img.shields.io/github/stars/emotixco/claude-skills-founder?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 13 founder-side skills for idea validation, competitor research, pricing, MVP scope, GTM, and fundraising with source-linked data.
 - [小红书图文与实况图·红鸦 AI](https://github.com/rnthking/redya-skills) ![★](https://img.shields.io/github/stars/rnthking/redya-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Draft illustrated Xiaohongshu posts and create Live Photos from topics, product photos, or reference posts with the RedYA API.
 - [gnawbit/tabretake](https://github.com/gnawbit/tabretake) ![★](https://img.shields.io/github/stars/gnawbit/tabretake?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings, with a local CLI and agent skill for Claude Code, Codex, and Cursor.
+- [manalens/game-marketing-skills](https://github.com/manalens/game-marketing-skills) ![★](https://img.shields.io/github/stars/manalens/game-marketing-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 22 MIT skills for indie game marketing: devlogs from git, Shorts scripts, Reddit plans with 200 subreddits' rules, Steam page review, launch timeline, and wishlist attribution. Drafts only.
 
 ---
 
