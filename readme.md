@@ -402,6 +402,7 @@ Utilities and tools to enhance your Claude workflow.
 - [yylo-dev/yylo](https://github.com/yylo-dev/yylo) ![★](https://img.shields.io/github/stars/yylo-dev/yylo?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Command-line orchestrator for coding agents with typed task boundaries, per-task worktrees, and a risk-based merge queue.
 - [UiPath/coder_eval](https://github.com/UiPath/coder_eval) ![★](https://img.shields.io/github/stars/UiPath/coder_eval?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Measures whether a skill actually triggers via precision, recall, and F1 over labelled prompt datasets across 4 agents.
 - [shannonbay/Quarterdeck](https://github.com/shannonbay/Quarterdeck) ![★](https://img.shields.io/github/stars/shannonbay/Quarterdeck?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Persistent goals for Claude Code: standing objectives that run on a schedule or on watches, with memory, and actions you approve from a Goals pane.
+- [dmae97/omk](https://github.com/dmae97/omk) ![★](https://img.shields.io/github/stars/dmae97/omk?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Open-source AI coding agent for the terminal (TypeScript, MIT) that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes; can reuse an existing Claude Code login.
 
 ### Memory & Context Management
 
