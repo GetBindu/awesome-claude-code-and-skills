@@ -469,6 +469,7 @@ Utilities and tools to enhance your Claude workflow.
 - [AtlasCloudAI/mcp-server](https://github.com/AtlasCloudAI/mcp-server) ![★](https://img.shields.io/github/stars/AtlasCloudAI/mcp-server?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MCP server for Atlas Cloud's image, video, 3D, audio, and LLM models, with media upload, usage tracking, and a hosted OAuth endpoint or local `npx atlascloud-mcp`.
 
 - [SamurAIGPT/muapi-mcp-server](https://github.com/SamurAIGPT/muapi-mcp-server) ![★](https://img.shields.io/github/stars/SamurAIGPT/muapi-mcp-server?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MuAPI MCP server with hosted Streamable HTTP and self-hosted options for model discovery, image/video/audio generation, media editing, and enhancement.
+- [kochetkov-ma/claude-brewcode (BrewPage MCP)](https://github.com/kochetkov-ma/claude-brewcode/tree/main/mcp/brewpage) ![★](https://img.shields.io/github/stars/kochetkov-ma/claude-brewcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Remote MCP server (`https://brewpage.app/mcp`) and npm package that let Claude Code publish HTML, Markdown, files or JSON and get a public HTTPS link, no signup.
 
 ### API & Integration Tools
 
