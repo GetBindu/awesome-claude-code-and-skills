@@ -510,6 +510,7 @@ Utilities and tools to enhance your Claude workflow.
 - [ZeframLou/call-me](https://github.com/ZeframLou/call-me) ![★](https://img.shields.io/github/stars/ZeframLou/call-me?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Minimal plugin that lets Claude Code call you on the phone, useful for long-running autonomous runs.
 - [ccusage/ccusage](https://github.com/ccusage/ccusage) ![★](https://img.shields.io/github/stars/ccusage/ccusage?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - `npx ccusage` CLI parsing local Claude Code JSONL logs for token usage and cost by day, month, session, and model.
 - [dspv/caprock](https://github.com/dspv/caprock) ![★](https://img.shields.io/github/stars/dspv/caprock?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local, open-source web dashboard for Claude Code sessions covering Codex, OpenCode, and Gemini with live activity and alerts.
+- [novastudio1shop-source/agent-wrapped](https://github.com/novastudio1shop-source/agent-wrapped) ![★](https://img.shields.io/github/stars/novastudio1shop-source/agent-wrapped?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Single-file browser page that reads local Claude Code JSONL logs (nothing uploaded) to show where your usage limit went: oversized context, cache rebuilds, tool results, subagent cost and spend by project, plus a year-in-review card.
 
 ### Configuration & Templates
 
