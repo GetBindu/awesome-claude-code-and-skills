@@ -117,6 +117,7 @@ Extensive collections of skills spanning multiple domains — good starting poin
   - Agent-callable AI visual skills: presentations, background removal, image translation, inpainting, logos, posters, storyboards
   - Works with Claude Code, Cursor, Codex, Gemini CLI, and any SKILL.md agent
   - One short skill call per output; MIT-licensed; also runs in-browser at surgepix.ai
+- [masboyalexandria/agent-skills-by-masboy](https://github.com/masboyalexandria/agent-skills-by-masboy) ![★](https://img.shields.io/github/stars/masboyalexandria/agent-skills-by-masboy?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Catalog of free MIT agent skills with deterministic checker scripts and worked examples on real data: pre-review scan, commit writer, README generator, project diagnostics, stablecoin yield snapshot.
 
 ## Development & Engineering
 
@@ -152,6 +153,9 @@ Skills focused on software development, code quality, and engineering workflows.
 - [Maksim-Burtsev/simple-man](https://github.com/Maksim-Burtsev/simple-man) ![★](https://img.shields.io/github/stars/Maksim-Burtsev/simple-man?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Strips praise, recaps, and filler from agent answers while keeping every actionable fact, with one-line fixes.
 - [chl03ks/shut-up-and-code](https://github.com/chl03ks/shut-up-and-code) ![★](https://img.shields.io/github/stars/chl03ks/shut-up-and-code?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Load-bearing comments only: ships a comment only when deleting it costs the reader something the code cannot tell them.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) ![★](https://img.shields.io/github/stars/buddy/buddy-plugin?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Official Buddy.Works plugin and skill with `/deploy`, `/expose`, `/logs`, `/domain` and `/ci` commands for deploying apps to sandboxes, publishing static sites, opening tunnels and running CI/CD pipelines through the bdy CLI.
+- [masboyalexandria/commit-craft-lite](https://github.com/masboyalexandria/commit-craft-lite) ![★](https://img.shields.io/github/stars/masboyalexandria/commit-craft-lite?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Conventional-commit messages from your diff: three ranked candidates with reasoning, breaking-change detection, and split suggestions.
+- [masboyalexandria/readme-lite](https://github.com/masboyalexandria/readme-lite) ![★](https://img.shields.io/github/stars/masboyalexandria/readme-lite?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Drafts a repo README from real codebase facts with a 10-element completeness score; unproven details become explicit placeholders.
+- [masboyalexandria/project-doctor](https://github.com/masboyalexandria/project-doctor) ![★](https://img.shields.io/github/stars/masboyalexandria/project-doctor?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Diagnoses why a project will not start — runtime vs engines, missing deps, .env key gaps, port conflicts — with the exact fix command per blocker.
 
 ### Specialized Agents
 
@@ -280,6 +284,7 @@ Professional-grade security skills for vulnerability detection, code auditing, a
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) ![★](https://img.shields.io/github/stars/gitleaks/gitleaks?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Detects secrets in code and git history — catches keys an agent pasted into a commit, with a GitHub Action and Docker image.
 - [shanjeevrajendran/cloakroom](https://github.com/shanjeevrajendran/cloakroom) ![★](https://img.shields.io/github/stars/shanjeevrajendran/cloakroom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Masks API keys, secrets, and PII on your machine before the model sees them, restoring real values for local tools.
 - [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) ![★](https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local input firewall for AI agents scanning text and files with 1,554 patterns for prompt injection and credential leaks.
+- [masboyalexandria/review-lite](https://github.com/masboyalexandria/review-lite) ![★](https://img.shields.io/github/stars/masboyalexandria/review-lite?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 60-second deterministic pre-review scan for secret patterns, empty catches, debug leftovers, oversized files and missing tests, with a traffic-light report and file:line findings.
 
 ### Compliance & Auditing
 
