@@ -405,6 +405,7 @@ Utilities and tools to enhance your Claude workflow.
 - [UiPath/coder_eval](https://github.com/UiPath/coder_eval) ![★](https://img.shields.io/github/stars/UiPath/coder_eval?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Measures whether a skill actually triggers via precision, recall, and F1 over labelled prompt datasets across 4 agents.
 - [shannonbay/Quarterdeck](https://github.com/shannonbay/Quarterdeck) ![★](https://img.shields.io/github/stars/shannonbay/Quarterdeck?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Persistent goals for Claude Code: standing objectives that run on a schedule or on watches, with memory, and actions you approve from a Goals pane.
 - [dmae97/omk](https://github.com/dmae97/omk) ![★](https://img.shields.io/github/stars/dmae97/omk?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Open-source AI coding agent for the terminal (TypeScript, MIT) that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes; can reuse an existing Claude Code login.
+- [Danilqa/kombinat](https://github.com/Danilqa/kombinat) ![★](https://img.shields.io/github/stars/Danilqa/kombinat?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs Claude Code, Codex or any CLI agent on a schedule or webhook, from markdown files in your repo, on your own machine with the subscription you already pay for; local dashboard with run history and transcripts.
 
 ### Memory & Context Management
 
