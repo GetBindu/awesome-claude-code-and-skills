@@ -244,6 +244,8 @@ Orchestrate multiple Claude agents to work together on complex tasks.
 
 - [alookai/alook](https://github.com/alookai/alook) ![★](https://img.shields.io/github/stars/alookai/alook?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local-first group chat for people and coding agents, including Claude Code, working together in shared rooms.
 
+- [anton-abyzov/specwithcode](https://github.com/anton-abyzov/specwithcode) ![★](https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Desktop app where a coordinator splits a goal into Claude Code, Codex and Copilot worker threads in separate git worktrees, with fallback to another signed-in provider at a usage limit.
+
 ### Parallel Processing
 
 - [Dicklesworthstone/claude_code_agent_farm](https://github.com/Dicklesworthstone/claude_code_agent_farm) ![★](https://img.shields.io/github/stars/Dicklesworthstone/claude_code_agent_farm?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs 20-50 Claude agents in parallel with lock-based coordination and a tmux monitoring dashboard.
