@@ -245,6 +245,7 @@ Orchestrate multiple Claude agents to work together on complex tasks.
 - [alookai/alook](https://github.com/alookai/alook) ![★](https://img.shields.io/github/stars/alookai/alook?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local-first group chat for people and coding agents, including Claude Code, working together in shared rooms.
 
 - [anton-abyzov/specwithcode](https://github.com/anton-abyzov/specwithcode) ![★](https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Desktop app where a coordinator splits a goal into Claude Code, Codex and Copilot worker threads in separate git worktrees, with fallback to another signed-in provider at a usage limit.
+- [AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for autonomous research that treats prompt engineering as engineering; 18 roles with 230.6 KiB of prompts run research across more than 10 fields.
 
 ### Parallel Processing
 
@@ -369,6 +370,8 @@ Skills for marketing professionals, content creators, and growth teams.
 - [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) ![★](https://img.shields.io/github/stars/ZeroPointRepo/youtube-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 12 skills for YouTube transcripts, video search, channel browsing, and playlist extraction via the Agent Skills format.
 - [neuman/nopekit](https://github.com/neuman/nopekit) ![★](https://img.shields.io/github/stars/neuman/nopekit?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for designing physical things (CAD, 3D printing, thermal, structures) with math/physics gates.
 - [Arcmira: YouTube Transcript Search](https://github.com/arcmira/arcmira/tree/master/skills) - Six research skills for timestamped quote search, speaker appearances, sponsors, recommendations, and company monitoring.
+- [AutoResearch-Factory/AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/AgonAlpha?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for alpha factor mining with an adversarial reviewer that reruns and can veto each candidate; 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR.
+- [AutoResearch-Factory/AutoSR](https://github.com/AutoResearch-Factory/AutoSR) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/AutoSR?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for symbolic regression that searches research states with a proposer and a reviewer; it recovers exact laws on 3 cp3-bench tasks that 12 published SR systems did not solve.
 
 ---
 
