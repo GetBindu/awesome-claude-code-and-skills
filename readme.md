@@ -396,6 +396,7 @@ Utilities and tools to enhance your Claude workflow.
 - [MarlBurroW/sillage](https://github.com/MarlBurroW/sillage) ![★](https://img.shields.io/github/stars/MarlBurroW/sillage?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted, mobile-first web UI driving native Claude Code and Codex CLIs with sessions, full-text search, and an IDE panel.
 - [scgopi/GraphCode](https://github.com/scgopi/GraphCode) ![★](https://img.shields.io/github/stars/scgopi/GraphCode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Native macOS app wiring agent sessions into a graph where every node is a live terminal with hand-off edges.
 - [lcestou/dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) ![★](https://img.shields.io/github/stars/lcestou/dsh-oh-my-claude?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Plugin for dsh (DeepSeek Harness) that runs the logged-in Claude Code CLI as a model provider in dsh's web UI. Sessions resume after restarts, permission prompts and plan reviews show up in the browser, workspaces can run on remote machines over SSH, and the UI works from a phone.
+- [mtskf/quoll](https://github.com/mtskf/quoll) ![★](https://img.shields.io/github/stars/mtskf/quoll?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - VS Code extension that edits Markdown with an Obsidian-style live preview and sends the current file or selection to Claude Code as an `@file#L10-20` reference.
 
 ### Agent Harnesses & Meta-Tools
 
