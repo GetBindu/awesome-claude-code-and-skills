@@ -522,6 +522,7 @@ Utilities and tools to enhance your Claude workflow.
 - [ZeframLou/call-me](https://github.com/ZeframLou/call-me) ![★](https://img.shields.io/github/stars/ZeframLou/call-me?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Minimal plugin that lets Claude Code call you on the phone, useful for long-running autonomous runs.
 - [ccusage/ccusage](https://github.com/ccusage/ccusage) ![★](https://img.shields.io/github/stars/ccusage/ccusage?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - `npx ccusage` CLI parsing local Claude Code JSONL logs for token usage and cost by day, month, session, and model.
 - [dspv/caprock](https://github.com/dspv/caprock) ![★](https://img.shields.io/github/stars/dspv/caprock?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local, open-source web dashboard for Claude Code sessions covering Codex, OpenCode, and Gemini with live activity and alerts.
+- [useorpheus/orpheus-statusline](https://github.com/useorpheus/orpheus-statusline) ![★](https://img.shields.io/github/stars/useorpheus/orpheus-statusline?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin and mod that keeps the 5-hour and weekly usage limits with reset times in view, plus /orpheus-usage; no network calls.
 
 ### Configuration & Templates
 
