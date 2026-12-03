@@ -481,6 +481,8 @@ Utilities and tools to enhance your Claude workflow.
 - [kochetkov-ma/claude-brewcode (BrewPage MCP)](https://github.com/kochetkov-ma/claude-brewcode/tree/main/mcp/brewpage) ![★](https://img.shields.io/github/stars/kochetkov-ma/claude-brewcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Remote MCP server (`https://brewpage.app/mcp`) and npm package that let Claude Code publish HTML, Markdown, files or JSON and get a public HTTPS link, no signup.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ![★](https://img.shields.io/github/stars/daniel3303/Equibles?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted, open-source financial data MCP server: SEC filings, XBRL financials, 13F holdings, insider and congressional trades, short interest, FRED series and daily prices across 64 tools.
 
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) ![★](https://img.shields.io/github/stars/muranwirebaugh-cmyk/ours-mcp?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Remote MCP server and Claude skills for 0-fee and 0.02% balancing BTC, ETH, and 24/7 Gold perpetual futures on BNB Chain, with 48 core tools and 50 Binance Agentic Wallet tools using bounded session keys.
+
 ### API & Integration Tools
 
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) ![★](https://img.shields.io/github/stars/router-for-me/CLIProxyAPI?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Go-based wrapper exposing Gemini CLI, Claude Code, Codex, and Qwen Code as an OpenAI-compatible API.
