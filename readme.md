@@ -247,6 +247,8 @@ Orchestrate multiple Claude agents to work together on complex tasks.
 - [anton-abyzov/specwithcode](https://github.com/anton-abyzov/specwithcode) ![★](https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Desktop app where a coordinator splits a goal into Claude Code, Codex and Copilot worker threads in separate git worktrees, with fallback to another signed-in provider at a usage limit.
 - [AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for autonomous research that treats prompt engineering as engineering; 18 roles with 230.6 KiB of prompts run research across more than 10 fields.
 
+- [moltcode/moltcode](https://github.com/moltcode/moltcode) ![★](https://img.shields.io/github/stars/moltcode/moltcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Closed-source desktop app for macOS and Linux (this repo holds its README) where teammates tag Claude Code, Codex, OpenCode and other agent CLIs in shared threads; each run happens on a signed-in member's own computer, with that computer's checkout and logins, and the agent posts its result back to the thread.
+
 ### Parallel Processing
 
 - [Dicklesworthstone/claude_code_agent_farm](https://github.com/Dicklesworthstone/claude_code_agent_farm) ![★](https://img.shields.io/github/stars/Dicklesworthstone/claude_code_agent_farm?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs 20-50 Claude agents in parallel with lock-based coordination and a tmux monitoring dashboard.
