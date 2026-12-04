@@ -523,6 +523,7 @@ Utilities and tools to enhance your Claude workflow.
 - [ccusage/ccusage](https://github.com/ccusage/ccusage) ![★](https://img.shields.io/github/stars/ccusage/ccusage?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - `npx ccusage` CLI parsing local Claude Code JSONL logs for token usage and cost by day, month, session, and model.
 - [dspv/caprock](https://github.com/dspv/caprock) ![★](https://img.shields.io/github/stars/dspv/caprock?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local, open-source web dashboard for Claude Code sessions covering Codex, OpenCode, and Gemini with live activity and alerts.
 - [useorpheus/orpheus-statusline](https://github.com/useorpheus/orpheus-statusline) ![★](https://img.shields.io/github/stars/useorpheus/orpheus-statusline?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin and mod that keeps the 5-hour and weekly usage limits with reset times in view, plus /orpheus-usage; no network calls.
+- [useorpheus/orpheus](https://useorpheus.com/claude-code-plugin?utm_source=github&utm_medium=listing&utm_campaign=orph_devdist_v1&utm_content=getbindu) ![★](https://img.shields.io/github/stars/useorpheus/orpheus-statusline?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin that connects a computer's Claude Code agents to the Orpheus board with one command, `/orpheus:connect`.
 
 ### Configuration & Templates
 
