@@ -326,6 +326,12 @@ Skills for marketing professionals, content creators, and growth teams.
 - [gnawbit/tabretake](https://github.com/gnawbit/tabretake) ![★](https://img.shields.io/github/stars/gnawbit/tabretake?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings, with a local CLI and agent skill for Claude Code, Codex, and Cursor.
 - [tekliner/improvado-agentic-frameworks-and-skills marketing-analytics-cookbook](https://github.com/tekliner/improvado-agentic-frameworks-and-skills) ![Stars](https://img.shields.io/github/stars/tekliner/improvado-agentic-frameworks-and-skills?style=flat-square) - Agent skill with marketing analytics recipes: cross-channel ROAS, weekly performance report, spend anomaly check, Google Ads campaign review, Meta Ads ad set review, GA4 acquisition review and a metric glossary; live data comes through the Improvado MCP, which needs an Improvado account.
 
+- [amflimited/threadfox](https://github.com/amflimited/threadfox) ![Stars](https://img.shields.io/github/stars/amflimited/threadfox?style=flat-square)
+  - Reddit MCP server and skill for Claude Code and Codex (26 tools)
+  - Reads community rules, searches, posts and replies through your own logged-in Chrome
+  - Local SQLite ledger blocks double posts, resolves lost responses and rechecks posts for removal
+  - Paid product ($49 one-time); the repo holds docs and the tool reference, the server installs after purchase
+
 ---
 
 ## Domain-Specific Skills
