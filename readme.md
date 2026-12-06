@@ -372,6 +372,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [Arcmira: YouTube Transcript Search](https://github.com/arcmira/arcmira/tree/master/skills) - Six research skills for timestamped quote search, speaker appearances, sponsors, recommendations, and company monitoring.
 - [AutoResearch-Factory/AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/AgonAlpha?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for alpha factor mining with an adversarial reviewer that reruns and can veto each candidate; 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR.
 - [AutoResearch-Factory/AutoSR](https://github.com/AutoResearch-Factory/AutoSR) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/AutoSR?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for symbolic regression that searches research states with a proposer and a reviewer; it recovers exact laws on 3 cp3-bench tasks that 12 published SR systems did not solve.
+- [cheetah-trade/orla-finance-ai-recipes](https://github.com/cheetah-trade/orla-finance-ai-recipes) ![★](https://img.shields.io/github/stars/cheetah-trade/orla-finance-ai-recipes?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 23 finance skills and prompts (receivables, bills due, cash forecast, month close, bank requests), each checked on a sample file against a hand-counted answer key.
 
 ---
 
