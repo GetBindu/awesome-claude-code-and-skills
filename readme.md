@@ -294,6 +294,8 @@ Professional-grade security skills for vulnerability detection, code auditing, a
 
 Skills for marketing professionals, content creators, and growth teams.
 
+- [FairValid email-verification skill](https://github.com/moonlitnayeem/fairvalid-ai/tree/main/skills/email-verification) - Verify emails, check job results and read credits through hosted MCP; account and OAuth or API key required.
+
 - [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill) ![★](https://img.shields.io/github/stars/humanpen/humanpen-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Document-level AI humanizer for .docx/.pptx keeping every fact, number, table, and all formatting intact without exposing the document.
 - [cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) ![★](https://img.shields.io/github/stars/cognyai/claude-code-marketing-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 5 free marketing skills for SEO Audit, Landing Page Review, Competitor Analysis, Ad Copy, and Lead Qualification.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ![★](https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 23 professional marketing skills covering CRO, copywriting, SEO, paid advertising, and growth tactics.
