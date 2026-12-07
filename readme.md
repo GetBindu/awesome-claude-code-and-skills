@@ -289,6 +289,11 @@ Professional-grade security skills for vulnerability detection, code auditing, a
 - [shanjeevrajendran/cloakroom](https://github.com/shanjeevrajendran/cloakroom) ![★](https://img.shields.io/github/stars/shanjeevrajendran/cloakroom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Masks API keys, secrets, and PII on your machine before the model sees them, restoring real values for local tools.
 - [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) ![★](https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local input firewall for AI agents scanning text and files with 1,554 patterns for prompt injection and credential leaks.
 
+- [NovaCode37/claude-security-skills](https://github.com/NovaCode37/claude-security-skills) ![Stars](https://img.shields.io/github/stars/NovaCode37/claude-security-skills?style=flat-square)
+  - Eight security skills running on the Python standard library, with no runtime dependencies
+  - Secret scanning with entropy gating and vendor rules (AWS, GitHub, Stripe, OpenAI, Hugging Face, Groq, Cohere), AST-based Python SAST tagged with CWEs, prompt-injection red-teaming with canary detection
+  - HTTP header, JWT, Dockerfile, CORS and dependency auditing; every engine also runs from the CLI and exits non-zero on a finding, so it doubles as a CI step
+
 ### Compliance & Auditing
 
 - [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ![★](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Security-focused skill collection covering secure document handling, development, and data analysis tools.
