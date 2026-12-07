@@ -284,6 +284,8 @@ Professional-grade security skills for vulnerability detection, code auditing, a
 - [shanjeevrajendran/cloakroom](https://github.com/shanjeevrajendran/cloakroom) ![★](https://img.shields.io/github/stars/shanjeevrajendran/cloakroom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Masks API keys, secrets, and PII on your machine before the model sees them, restoring real values for local tools.
 - [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) ![★](https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local input firewall for AI agents scanning text and files with 1,554 patterns for prompt injection and credential leaks.
 
+- [bradley0710/shipvet](https://github.com/bradley0710/shipvet) ![★](https://img.shields.io/github/stars/bradley0710/shipvet?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local-first, zero-dependency Agent Skill (`skills/shipvet-preflight/SKILL.md`), 10-tool read-only MCP server, CLI, and GitHub Action for pre-flight security audits (7-ecosystem slopsquatting, secret scanning, IaC/OpenAPI/MCP config checks, `CLAUDE.md` token budget, and copyleft license guard).
+
 ### Compliance & Auditing
 
 - [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ![★](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Security-focused skill collection covering secure document handling, development, and data analysis tools.
