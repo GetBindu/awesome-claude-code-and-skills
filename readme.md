@@ -298,6 +298,7 @@ Professional-grade security skills for vulnerability detection, code auditing, a
 
 - [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ![★](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Security-focused skill collection covering secure document handling, development, and data analysis tools.
 - [modulate-ai/velma-skills](https://github.com/modulate-ai/velma-skills) ![★](https://img.shields.io/github/stars/modulate-ai/velma-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Agent Skills for Velma voice AI that detect deepfake audio and AI-generated music, redact PII, and transcribe speech using curl.
+- [secuveri/claude-plugin](https://github.com/secuveri/claude-plugin) ![★](https://img.shields.io/github/stars/secuveri/claude-plugin?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin (MIT) for identity and age verification: hosted MCP server plus integration and workflow skills for KYC checks, webhook signature verification and sandbox tests.
 
 ---
 
