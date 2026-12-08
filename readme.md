@@ -122,6 +122,7 @@ Extensive collections of skills spanning multiple domains — good starting poin
   - MIT-licensed Agent Skills for software design, implementation, release checks, and documentation
   - Per-runtime installation guidance for Claude Code, Codex, and Cursor
   - Explicit tool requirements and bundled Markdown references
+- [minicoursegenerator/skills-for-course-creators](https://github.com/minicoursegenerator/skills-for-course-creators) ![★](https://img.shields.io/github/stars/minicoursegenerator/skills-for-course-creators?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Curated agent skills for educators, L&D teams and course creators: lesson planning, rubrics, role-play, SCORM, slides and video
 
 ## Development & Engineering
 
