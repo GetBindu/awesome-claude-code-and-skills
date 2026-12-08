@@ -517,6 +517,7 @@ Utilities and tools to enhance your Claude workflow.
 - [evalstate/fast-agent](https://github.com/evalstate/fast-agent) ![★](https://img.shields.io/github/stars/evalstate/fast-agent?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Build and evaluate agents with model, Skills, MCP, and ACP support via a Python research-grade harness.
 - [aeonfun/aeon](https://github.com/aeonfun/aeon) ![★](https://img.shields.io/github/stars/aeonfun/aeon?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Autonomous agent framework running entirely inside GitHub Actions with cron-scheduled Markdown skills and 70+ Agent Skills.
 - [orbi-build/orbi](https://github.com/orbi-build/orbi) ![★](https://img.shields.io/github/stars/orbi-build/orbi?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hostable (AGPL-3.0) GitHub App that turns a labeled Issue into an independently reviewed, merged PR and tagged release.
+- [cleatdev/cleat](https://github.com/cleatdev/cleat) ![★](https://img.shields.io/github/stars/cleatdev/cleat?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs Claude Code with permissions off in one Docker container per project, so it can install packages and keep working overnight while your machine stays clean.
 
 ### Monitoring & Observability
 
