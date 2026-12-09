@@ -341,7 +341,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [ASOScan/aso-skills](https://github.com/ASOScan/aso-skills) ![★](https://img.shields.io/github/stars/ASOScan/aso-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 9 MIT-licensed skills with a router that bring ASOScan (https://asoscan.com), a complete App Store Optimization platform for the App Store and Google Play (also in the web dashboard, the ChatGPT app and the MCP server), into Claude: keyword research, daily ranks, keyword opportunities, competitor keywords, metadata audit and review insights.
 
 ---
-- [Virlo-AI/social-media-skills](https://github.com/Virlo-AI/social-media-skills) ![★](https://img.shields.io/github/stars/Virlo-AI/social-media-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 17 free Agent Skills for TikTok, Instagram Reels, and YouTube Shorts research: niche breakouts, trend radar, hook banks, sound scouting, creator teardowns, scripts, and Meta Ad Library watch (live data via Virlo MCP/API; requires a Virlo API key).
+- [Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform) ![★](https://img.shields.io/github/stars/Virlo-AI/openshortform?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - OpenShortForm: open-source short-form video intelligence for TikTok, Instagram Reels and YouTube Shorts. A free account audit that measures every post against the creator's own typical views (no API key), plus 17 skills for niche breakouts, trend radar, hook banks, sound scouting, teardowns, scripts and Meta Ad Library watch (live data via Virlo MCP/API).
 
 ## Domain-Specific Skills
 
