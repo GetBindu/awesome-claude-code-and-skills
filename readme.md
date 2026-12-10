@@ -294,6 +294,11 @@ Professional-grade security skills for vulnerability detection, code auditing, a
   - Secret scanning with entropy gating and vendor rules (AWS, GitHub, Stripe, OpenAI, Hugging Face, Groq, Cohere), AST-based Python SAST tagged with CWEs, prompt-injection red-teaming with canary detection
   - HTTP header, JWT, Dockerfile, CORS and dependency auditing; every engine also runs from the CLI and exits non-zero on a finding, so it doubles as a CI step
 
+- [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) ![Stars](https://img.shields.io/github/stars/foredstudio/oleg-x402-tools?style=flat-square)
+  - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`, 727 tools) and 366 pay-per-call x402 v2 (Base & Polygon USDC, `$0.001–$0.10`/call) audit APIs with zero API key or signup required
+  - Covers DevSecOps, webhook security (`/api/webhook-security-audit`), JSON Schema linting (`/api/json-schema-audit`), GitHub repo health (`/api/github-repo-health`), x402 compliance probing (`/api/x402-probe`), SEO/sitemap audits, and DNS/TLS/DMARC checks
+  - Includes free `/api/sample/*` endpoints and OpenAPI 3.1 / `llms.txt` discovery for Claude Code, Cursor, Codex, and Gemini CLI agents
+
 ### Compliance & Auditing
 
 - [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ![★](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Security-focused skill collection covering secure document handling, development, and data analysis tools.
