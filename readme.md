@@ -455,6 +455,7 @@ Utilities and tools to enhance your Claude workflow.
 - [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim) ![★](https://img.shields.io/github/stars/Thanatos9404/llmslim?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local MCP memory server storing messages word-for-word in SQLite/PostgreSQL with token-budgeted recall and no LLM call.
 - [mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server) ![★](https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MCP memory server with feedback-ranked recall and one key shared across Claude Code, Cursor, VS Code, and ChatGPT.
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) ![★](https://img.shields.io/github/stars/ClickHouse/loom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted shared memory for Claude Code, Codex and other agents, with a Claude Code plugin that loads context at session start; memories are linked to the code they name.
+- [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) ![★](https://img.shields.io/github/stars/cocoindex-io/cocomem?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local full-text search over past Claude Code, Codex, Gemini CLI, opencode and Cursor sessions via SQLite FTS5 over the logs on disk, as a CLI, MCP server, skill and Claude Code plugin.
 
 ### MCP Servers & Integrations
 
