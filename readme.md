@@ -389,6 +389,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [TripoGrowthLab/vibe-gaming-interactive-playbook](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook) ![★](https://img.shields.io/github/stars/TripoGrowthLab/vibe-gaming-interactive-playbook?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Tripo's skill and Claude Code plugin for making a small 3D browser game (three.js + Vite), with models generated through the Tripo MCP.
 
 ---
+- [freecompub/parcoursup-skill](https://github.com/freecompub/parcoursup-skill) ![★](https://img.shields.io/github/stars/freecompub/parcoursup-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - French post-bac orientation skill: builds a Parcoursup wishlist from a student's chosen terminale specialties and reads each program's official admission criteria, access rates, and per-university success and value-added, using open government data.
 
 ## Productivity Tools
 
