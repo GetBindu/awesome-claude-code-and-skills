@@ -495,6 +495,7 @@ Utilities and tools to enhance your Claude workflow.
 - [SamurAIGPT/muapi-mcp-server](https://github.com/SamurAIGPT/muapi-mcp-server) ![★](https://img.shields.io/github/stars/SamurAIGPT/muapi-mcp-server?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MuAPI MCP server with hosted Streamable HTTP and self-hosted options for model discovery, image/video/audio generation, media editing, and enhancement.
 - [kochetkov-ma/claude-brewcode (BrewPage MCP)](https://github.com/kochetkov-ma/claude-brewcode/tree/main/mcp/brewpage) ![★](https://img.shields.io/github/stars/kochetkov-ma/claude-brewcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Remote MCP server (`https://brewpage.app/mcp`) and npm package that let Claude Code publish HTML, Markdown, files or JSON and get a public HTTPS link, no signup.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ![★](https://img.shields.io/github/stars/daniel3303/Equibles?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted, open-source financial data MCP server: SEC filings, XBRL financials, 13F holdings, insider and congressional trades, short interest, FRED series and daily prices across 64 tools.
+- [sky-access/skyaccess-mcp](https://github.com/sky-access/skyaccess-mcp) ![★](https://img.shields.io/github/stars/sky-access/skyaccess-mcp?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key.
 
 ### API & Integration Tools
 
