@@ -294,6 +294,8 @@ Professional-grade security skills for vulnerability detection, code auditing, a
   - Secret scanning with entropy gating and vendor rules (AWS, GitHub, Stripe, OpenAI, Hugging Face, Groq, Cohere), AST-based Python SAST tagged with CWEs, prompt-injection red-teaming with canary detection
   - HTTP header, JWT, Dockerfile, CORS and dependency auditing; every engine also runs from the CLI and exits non-zero on a finding, so it doubles as a CI step
 
+- [ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) ![★](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Zero-dependency security scanner that audits Claude Code and other agent configs, MCP server definitions, and skills for plaintext credentials, unpinned or typosquatted packages, curl-piped installs, and permission wildcards. 26 rules, SARIF output, GitHub Action.
+
 ### Compliance & Auditing
 
 - [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ![★](https://img.shields.io/github/stars/BehiSecc/awesome-claude-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Security-focused skill collection covering secure document handling, development, and data analysis tools.
