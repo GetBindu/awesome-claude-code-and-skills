@@ -123,6 +123,8 @@ Extensive collections of skills spanning multiple domains — good starting poin
   - Per-runtime installation guidance for Claude Code, Codex, and Cursor
   - Explicit tool requirements and bundled Markdown references
 
+- [aniketatgithub/oncall-skills](https://github.com/aniketatgithub/oncall-skills) ![★](https://img.shields.io/github/stars/aniketatgithub/oncall-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Production-engineering judgment for AI coding agents: change-safety, alert triage, rollback calls, postmortems, each with an executable check and published evals.
+
 ## Development & Engineering
 
 Skills focused on software development, code quality, and engineering workflows.
