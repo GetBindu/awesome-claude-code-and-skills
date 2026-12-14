@@ -157,6 +157,7 @@ Skills focused on software development, code quality, and engineering workflows.
 - [Maksim-Burtsev/simple-man](https://github.com/Maksim-Burtsev/simple-man) ![★](https://img.shields.io/github/stars/Maksim-Burtsev/simple-man?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Strips praise, recaps, and filler from agent answers while keeping every actionable fact, with one-line fixes.
 - [chl03ks/shut-up-and-code](https://github.com/chl03ks/shut-up-and-code) ![★](https://img.shields.io/github/stars/chl03ks/shut-up-and-code?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Load-bearing comments only: ships a comment only when deleting it costs the reader something the code cannot tell them.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) ![★](https://img.shields.io/github/stars/buddy/buddy-plugin?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Official Buddy.Works plugin and skill with `/deploy`, `/expose`, `/logs`, `/domain` and `/ci` commands for deploying apps to sandboxes, publishing static sites, opening tunnels and running CI/CD pipelines through the bdy CLI.
+- [Moaz-Khur/look-first](https://github.com/Moaz-Khur/look-first) ![★](https://img.shields.io/github/stars/Moaz-Khur/look-first?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Working habits skill: a short brief before costly work, no invented facts, and tags showing what was checked.
 
 ### Specialized Agents
 
