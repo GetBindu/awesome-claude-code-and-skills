@@ -458,6 +458,7 @@ Utilities and tools to enhance your Claude workflow.
 
 ### MCP Servers & Integrations
 
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single ~8 MB Rust MCP server + Chrome MV3 extension for signed-in Chrome control, background desktop GUI, persistent PTYs, and atomic filesystem tools.
 - [oraios/serena](https://github.com/oraios/serena) ![★](https://img.shields.io/github/stars/oraios/serena?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Powerful coding agent toolkit with semantic capabilities, MCP server for retrieval/editing, and LSP integration.
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) ![★](https://img.shields.io/github/stars/nanocoai/nanoclaw?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Lightweight OpenClaw alternative for containers connecting to WhatsApp, Telegram, Slack, Discord, and Gmail.
 - [RichardAtCT/claude-code-telegram](https://github.com/RichardAtCT/claude-code-telegram) ![★](https://img.shields.io/github/stars/RichardAtCT/claude-code-telegram?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Telegram bot for remote Claude Code access with per-project session persistence and webhook notifications.
