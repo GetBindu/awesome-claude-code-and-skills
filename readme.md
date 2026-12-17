@@ -344,6 +344,7 @@ Skills for marketing professionals, content creators, and growth teams.
 
 ## Domain-Specific Skills
 
+- [yuzhang-zhong/AnyAPP-to-PersonalAgents](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents) ![★](https://img.shields.io/github/stars/yuzhang-zhong/AnyAPP-to-PersonalAgents?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Turns an app's useful job into a reusable personal-agent workflow, with 30 bilingual blueprints and an offline Python generator.
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) ![★](https://img.shields.io/github/stars/Donchitos/Claude-Code-Game-Studios?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Turns Claude Code into a full game development studio with 48 AI agents and 37 workflow skills.
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) ![★](https://img.shields.io/github/stars/tubeagentkit/youtube-transcript-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Fetch YouTube transcripts, search videos and channels, and extract playlists via a free-tier API with no yt-dlp or API key.
 - [equalang/equalang-skill](https://github.com/equalang/equalang-skill) ![★](https://img.shields.io/github/stars/equalang/equalang-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Translates documents, slides, spreadsheets, and e-books with layout preservation and transcribes recordings.
