@@ -340,6 +340,8 @@ Skills for marketing professionals, content creators, and growth teams.
 - [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) ![★](https://img.shields.io/github/stars/iart-ai/motion-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Open-source skills that teach coding agents to make motion graphics and video: kinetic typography, data-viz, explainers, short-form social clips, WebGL and Manim, split into installable packs.
 - [ASOScan/aso-skills](https://github.com/ASOScan/aso-skills) ![★](https://img.shields.io/github/stars/ASOScan/aso-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 9 MIT-licensed skills with a router that bring ASOScan (https://asoscan.com), a complete App Store Optimization platform for the App Store and Google Play (also in the web dashboard, the ChatGPT app and the MCP server), into Claude: keyword research, daily ranks, keyword opportunities, competitor keywords, metadata audit and review insights.
 
+- [lalawgwg99/seo-audit-skill](https://github.com/lalawgwg99/seo-audit-skill) ![★](https://img.shields.io/github/stars/lalawgwg99/seo-audit-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Website health-check skill in Traditional Chinese and English: SEO, design and passive-security scores with evidence, plus a prioritized fix list you can paste to an AI; install with `npx skills add lalawgwg99/seo-audit-skill --skill seo-audit`.
+
 ---
 
 ## Domain-Specific Skills
