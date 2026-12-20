@@ -617,3 +617,5 @@ We welcome contributions. To add a skill or tool: ensure the project is actively
 ## License
 
 CC0 - Public Domain. This curated list is maintained by the community for the community.
+
+- [henriquegpb/microkit (microinteraction-polish)](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) ![★](https://img.shields.io/github/stars/henriquegpb/microkit?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Agent skill that audits React UIs for missing interaction feedback and fixes each gap with MicroKit's accessible shadcn components.
