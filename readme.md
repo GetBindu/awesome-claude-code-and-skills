@@ -455,6 +455,7 @@ Utilities and tools to enhance your Claude workflow.
 - [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim) ![★](https://img.shields.io/github/stars/Thanatos9404/llmslim?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local MCP memory server storing messages word-for-word in SQLite/PostgreSQL with token-budgeted recall and no LLM call.
 - [mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server) ![★](https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MCP memory server with feedback-ranked recall and one key shared across Claude Code, Cursor, VS Code, and ChatGPT.
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) ![★](https://img.shields.io/github/stars/ClickHouse/loom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted shared memory for Claude Code, Codex and other agents, with a Claude Code plugin that loads context at session start; memories are linked to the code they name.
+- [move37-com/remynd-mcp](https://github.com/move37-com/remynd-mcp) ![★](https://img.shields.io/github/stars/move37-com/remynd-mcp?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
 
 ### MCP Servers & Integrations
 
