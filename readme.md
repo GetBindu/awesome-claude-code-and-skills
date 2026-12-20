@@ -556,6 +556,7 @@ Utilities and tools to enhance your Claude workflow.
 - [nadimtuhin/claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer) ![★](https://img.shields.io/github/stars/nadimtuhin/claude-token-optimizer?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Up to 90% token savings via progressive disclosure patterns, framework-specific optimization, and a 4-file architecture.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ![★](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Rewrites prompts and responses in compressed caveman-style language, claiming ~65% token reduction.
 - [msertdev/deadweight](https://github.com/msertdev/deadweight) ![★](https://img.shields.io/github/stars/msertdev/deadweight?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Rust CLI that measures what your setup adds to every request before you type and traces it to each plugin, skill, MCP server and hook; disables what you never use and loads what you use in only a few projects just there, with backup and undo.
+- [LambdaTest/embody (TestMu Embody)](https://github.com/LambdaTest/embody) ![★](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Hosted MCP server (`https://embody-mcp.lambdatest.com/mcp`, OAuth) and agent skills that lease Claude Code a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop by the minute.
 
 ---
 
