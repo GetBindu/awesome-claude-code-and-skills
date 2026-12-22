@@ -224,6 +224,7 @@ Skills and tools that stop agent output from looking machine-generated: design t
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ![★](https://img.shields.io/github/stars/fallow-rs/fallow?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Single-binary static analysis for TS/JS finding unused code, circular deps, duplication, and design-system drift.
 - [kucherenko/jscpd](https://github.com/kucherenko/jscpd) ![★](https://img.shields.io/github/stars/kucherenko/jscpd?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Copy/paste detector for 224 formats with dead-code, complexity hotspots, and one health score via a Rust engine.
 - [Nagarjuna2997/ios-agent-skill](https://github.com/Nagarjuna2997/ios-agent-skill) ![★](https://img.shields.io/github/stars/Nagarjuna2997/ios-agent-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Swift/SwiftUI guidance with local source examples, Apple reference retrieval, and 34 review and simulator tools via MCP.
+- [pzzaworks/byheart](https://github.com/pzzaworks/byheart) ![★](https://img.shields.io/github/stars/pzzaworks/byheart?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
 
 ---
 
@@ -433,6 +434,8 @@ Utilities and tools to enhance your Claude workflow.
 - [dmae97/omk](https://github.com/dmae97/omk) ![★](https://img.shields.io/github/stars/dmae97/omk?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Open-source AI coding agent for the terminal (TypeScript, MIT) that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes; can reuse an existing Claude Code login.
 - [Danilqa/kombinat](https://github.com/Danilqa/kombinat) ![★](https://img.shields.io/github/stars/Danilqa/kombinat?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs Claude Code, Codex or any CLI agent on a schedule or webhook, from markdown files in your repo, on your own machine with the subscription you already pay for; local dashboard with run history and transcripts.
 - [ztxtech/aion](https://github.com/ztxtech/aion) ![★](https://img.shields.io/github/stars/ztxtech/aion?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Research harness for time-series forecasting experiments with Claude Code and Codex project hooks, local memory, and a forecast backtest audit skill; install with npx @ztxtech/aion init.
+- [pzzaworks/trodden](https://github.com/pzzaworks/trodden) ![★](https://img.shields.io/github/stars/pzzaworks/trodden?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.
+- [pzzaworks/unsaid](https://github.com/pzzaworks/unsaid) ![★](https://img.shields.io/github/stars/pzzaworks/unsaid?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
 
 ### Memory & Context Management
 
