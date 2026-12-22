@@ -513,6 +513,7 @@ Utilities and tools to enhance your Claude workflow.
 - [1rgs/claude-code-proxy](https://github.com/1rgs/claude-code-proxy) ![★](https://img.shields.io/github/stars/1rgs/claude-code-proxy?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Run Claude Code on OpenAI and Gemini models via an Anthropic API proxy powered by LiteLLM with custom model mapping.
 - [sozercan/vekil](https://github.com/sozercan/vekil) ![★](https://img.shields.io/github/stars/sozercan/vekil?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Go reverse proxy exposing Anthropic, Gemini, and OpenAI-compatible APIs behind one endpoint, with a macOS menubar tray.
 - [tlgrcli/tlgr](https://github.com/tlgrcli/tlgr) ![★](https://img.shields.io/github/stars/tlgrcli/tlgr?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Plugin for operating a personal Telegram account through the tlgr CLI (MTProto) with JSON output and background webhooks.
+- [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ![★](https://img.shields.io/github/stars/mnfst/llm-gateway?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - TypeScript LLM gateway providing an endpoint compatible with the Anthropic and OpenAI APIs, with fallback tiers, per-key spending limits, and request logging.
 
 ### CLI Configuration Tools
 
