@@ -194,6 +194,7 @@ Skills focused on software development, code quality, and engineering workflows.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk) ![★](https://img.shields.io/github/stars/modem-dev/hunk?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Review-first terminal diff viewer for agent-authored changesets with multi-file streams and inline agent annotations.
 - [uiverify/uiverify](https://github.com/uiverify/uiverify) ![★](https://img.shields.io/github/stars/uiverify/uiverify?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Visual review for agent-written UI with before-and-after screenshots per component via skills plus a remote MCP server.
 - [awss1i/assay](https://github.com/awss1i/assay) ![★](https://img.shields.io/github/stars/awss1i/assay?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Deterministic QA for an agent-written web page: opens the page in Chromium through Playwright and reports contradictions.
+- [dmae97/adaptorch-skills](https://github.com/dmae97/adaptorch-skills) ![★](https://img.shields.io/github/stars/dmae97/adaptorch-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Offline agent skills and stdlib Python tools for Git-snapshot test verification, local PR diff guardrails, conflict-aware DAG planning, and claim provenance auditing.
 
 ---
 
