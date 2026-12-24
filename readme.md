@@ -347,6 +347,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [magichourhq/skills](https://github.com/magichourhq/skills) ![★](https://img.shields.io/github/stars/magichourhq/skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Official MIT-licensed AI video, image, and audio workflow skills for Claude Code, Codex, and other agents via the Magic Hour MCP server or API (API key required for generation).
 
 ---
+- [oaze-aigc/wechat-official-account-ops-skill](https://github.com/oaze-aigc/wechat-official-account-ops-skill) ![★](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - End-to-end WeChat Official Account operations in Muse: hotspot topics, original writing, licensed photos, layout and scheduled drafts; admin QR confirmation required before publishing.
 
 ## Domain-Specific Skills
 
