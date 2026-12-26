@@ -124,6 +124,7 @@ Extensive collections of skills spanning multiple domains — good starting poin
   - Per-runtime installation guidance for Claude Code, Codex, and Cursor
   - Explicit tool requirements and bundled Markdown references
 - [minicoursegenerator/skills-for-course-creators](https://github.com/minicoursegenerator/skills-for-course-creators) ![★](https://img.shields.io/github/stars/minicoursegenerator/skills-for-course-creators?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Curated agent skills for educators, L&D teams and course creators: lesson planning, rubrics, role-play, SCORM, slides and video
+- [wondelai/skills](https://github.com/wondelai/skills) ![★](https://img.shields.io/github/stars/wondelai/skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Wondel.ai Skills: 67 skills that apply methods from well-known business, design and engineering books to your own product. MIT-licensed.
 
 ## Development & Engineering
 
