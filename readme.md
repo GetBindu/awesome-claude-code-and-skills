@@ -215,6 +215,7 @@ Skills and tools that stop agent output from looking machine-generated: design t
   - DESIGN:OS CLI: free design skills and verification gates for Claude Code, Codex, Gemini CLI and Antigravity
   - Describe the UI in plain words; get web, SwiftUI or Figma-compatible output that must pass deterministic taste and accessibility gates before it ships
   - Runs locally; source-available under PolyForm Shield 1.0.0 (disclosure: I am the author)
+- [henriquegpb/microkit (microinteraction-polish)](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) ![★](https://img.shields.io/github/stars/henriquegpb/microkit?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Agent skill that audits React UIs for missing interaction feedback and fixes each gap with MicroKit's accessible shadcn components.
 
 ### Code Slop & Dead Code
 
@@ -625,5 +626,3 @@ We welcome contributions. To add a skill or tool: ensure the project is actively
 ## License
 
 CC0 - Public Domain. This curated list is maintained by the community for the community.
-
-- [henriquegpb/microkit (microinteraction-polish)](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) ![★](https://img.shields.io/github/stars/henriquegpb/microkit?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Agent skill that audits React UIs for missing interaction feedback and fixes each gap with MicroKit's accessible shadcn components.
