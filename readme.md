@@ -301,6 +301,7 @@ Professional-grade security skills for vulnerability detection, code auditing, a
   - Eight security skills running on the Python standard library, with no runtime dependencies
   - Secret scanning with entropy gating and vendor rules (AWS, GitHub, Stripe, OpenAI, Hugging Face, Groq, Cohere), AST-based Python SAST tagged with CWEs, prompt-injection red-teaming with canary detection
   - HTTP header, JWT, Dockerfile, CORS and dependency auditing; every engine also runs from the CLI and exits non-zero on a finding, so it doubles as a CI step
+- [idioma/txguard](https://github.com/idioma/txguard) ![★](https://img.shields.io/github/stars/idioma/txguard?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Pre-sign Web3 transaction, EIP-712 signature, and token honeypot security skills and remote MCP firewall across 12 EVM chains + Solana (`npx skills add idioma/txguard`).
 
 ### Compliance & Auditing
 
