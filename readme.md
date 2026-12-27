@@ -403,6 +403,7 @@ Utilities and tools to enhance your Claude workflow.
 
 ### Desktop Applications & GUI Tools
 
+- [smresponsibilities/diypets](https://github.com/smresponsibilities/diypets) ![★](https://img.shields.io/github/stars/smresponsibilities/diypets?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Native Rust desktop mascot engine with a Claude Code skill and MCP server (`diypets mcp`, stdio) that create, rig and animate SVG pets; requires the native diypets binary.
 - [sorkila/lockpaw](https://github.com/sorkila/lockpaw) ![★](https://img.shields.io/github/stars/sorkila/lockpaw?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Native Swift menu bar app that covers and input-locks the screen while agents work, glowing on pause or finish.
 - [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry) ![★](https://img.shields.io/github/stars/vivekchand/clawmetry?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local dashboard and kill switch reading session logs for Claude Code, Codex, Cursor, Gemini CLI, and OpenClaw.
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ![★](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - AI productivity studio with smart chat, 300+ built-in assistants, and unified access to frontier LLMs; cross-platform.
