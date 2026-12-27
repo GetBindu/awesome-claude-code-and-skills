@@ -125,6 +125,7 @@ Extensive collections of skills spanning multiple domains — good starting poin
   - Explicit tool requirements and bundled Markdown references
 - [minicoursegenerator/skills-for-course-creators](https://github.com/minicoursegenerator/skills-for-course-creators) ![★](https://img.shields.io/github/stars/minicoursegenerator/skills-for-course-creators?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Curated agent skills for educators, L&D teams and course creators: lesson planning, rubrics, role-play, SCORM, slides and video
 - [wondelai/skills](https://github.com/wondelai/skills) ![★](https://img.shields.io/github/stars/wondelai/skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Wondel.ai Skills: 67 skills that apply methods from well-known business, design and engineering books to your own product. MIT-licensed.
+- [spideydata/spideydata-skills](https://github.com/spideydata/spideydata-skills) ![★](https://img.shields.io/github/stars/spideydata/spideydata-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 65+ open-source Agent Skills for Google SERP, SEO audits, Reddit/YouTube/Amazon/Google Maps scraping, and structured web data extraction via Claude Code, Cursor, Codex, and OpenClaw ([catalog](https://kieapi.com/skills)).
 
 ## Development & Engineering
 
