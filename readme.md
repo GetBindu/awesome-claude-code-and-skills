@@ -469,6 +469,7 @@ Utilities and tools to enhance your Claude workflow.
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) ![★](https://img.shields.io/github/stars/ClickHouse/loom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted shared memory for Claude Code, Codex and other agents, with a Claude Code plugin that loads context at session start; memories are linked to the code they name.
 - [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) ![★](https://img.shields.io/github/stars/cocoindex-io/cocomem?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local full-text search over past Claude Code, Codex, Gemini CLI, opencode and Cursor sessions via SQLite FTS5 over the logs on disk, as a CLI, MCP server, skill and Claude Code plugin.
 - [mirabase/mirabase](https://github.com/mirabase/mirabase) ![★](https://img.shields.io/github/stars/mirabase/mirabase?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Shared versioned files, search and long-term memory for Claude Code, Codex and other MCP clients; extracted memories cite the source version and sentence, with a companion Claude Code plugin and skills.
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) ![★](https://img.shields.io/github/stars/QuoteMem/QuoteMem?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Lets Claude Code recall decisions across sessions and show the exact quotes behind them, including earlier versions after edits.
 
 ### MCP Servers & Integrations
 
