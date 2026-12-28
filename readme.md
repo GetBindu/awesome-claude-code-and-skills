@@ -560,6 +560,7 @@ Utilities and tools to enhance your Claude workflow.
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) ![★](https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Comprehensive best-practices guide covering prompting, planning, agent strategies, commands, skills, hooks, and workflows.
 - [sneg55/agent-starter](https://github.com/sneg55/agent-starter) ![★](https://img.shields.io/github/stars/sneg55/agent-starter?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Skills, hooks, templates, and engineering guides with `/new-project` scaffolding and a self-improvement loop.
 - [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) ![★](https://img.shields.io/github/stars/centminmod/my-claude-code-setup?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Shared starter configuration and CLAUDE.md "memory bank" system with hooks and subagents, frequently forked as reference.
+- [usui-y/draft-first](https://github.com/usui-y/draft-first) ![★](https://img.shields.io/github/stars/usui-y/draft-first?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Skill, CLAUDE.md rules and an optional PreToolUse hook that make Claude draft first and wait for your OK before sending, posting, submitting forms or deleting.
 
 ### Cost Optimization
 
