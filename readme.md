@@ -437,6 +437,7 @@ Utilities and tools to enhance your Claude workflow.
 - [dmae97/omk](https://github.com/dmae97/omk) ![★](https://img.shields.io/github/stars/dmae97/omk?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Open-source AI coding agent for the terminal (TypeScript, MIT) that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes; can reuse an existing Claude Code login.
 - [Danilqa/kombinat](https://github.com/Danilqa/kombinat) ![★](https://img.shields.io/github/stars/Danilqa/kombinat?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Runs Claude Code, Codex or any CLI agent on a schedule or webhook, from markdown files in your repo, on your own machine with the subscription you already pay for; local dashboard with run history and transcripts.
 - [ztxtech/aion](https://github.com/ztxtech/aion) ![★](https://img.shields.io/github/stars/ztxtech/aion?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Research harness for time-series forecasting experiments with Claude Code and Codex project hooks, local memory, and a forecast backtest audit skill; install with npx @ztxtech/aion init.
+- [Mine-FNL/skillmd-lint-vscode](https://github.com/Mine-FNL/skillmd-lint-vscode) ![★](https://img.shields.io/github/stars/Mine-FNL/skillmd-lint-vscode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - VS Code extension that runs the skillmd-lint CLI on SKILL.md files and surfaces findings in the Problems panel as you type.
 
 ### Memory & Context Management
 
