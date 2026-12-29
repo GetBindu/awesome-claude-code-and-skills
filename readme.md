@@ -579,6 +579,7 @@ Resources for mastering Claude skills and understanding best practices.
 ### Learning & Tutoring Skills
 
 - [Li-Evan/Bloom](https://github.com/Li-Evan/Bloom) ![★](https://img.shields.io/github/stars/Li-Evan/Bloom?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - One-on-one Socratic tutor skill based on Benjamin Bloom's "2 Sigma" research, teaching one adapted lesson at a time.
+- [atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything) ![★](https://img.shields.io/github/stars/atharva557/teach-me-everything?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Turns any topic or your own notes into an interactive study book (one HTML file) with quizzes, flashcards, simulations and a timed practice test.
 
 ### Comprehensive Guides
 
