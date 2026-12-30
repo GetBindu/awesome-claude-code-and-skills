@@ -519,6 +519,7 @@ Utilities and tools to enhance your Claude workflow.
 - [sozercan/vekil](https://github.com/sozercan/vekil) ![★](https://img.shields.io/github/stars/sozercan/vekil?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Go reverse proxy exposing Anthropic, Gemini, and OpenAI-compatible APIs behind one endpoint, with a macOS menubar tray.
 - [tlgrcli/tlgr](https://github.com/tlgrcli/tlgr) ![★](https://img.shields.io/github/stars/tlgrcli/tlgr?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Plugin for operating a personal Telegram account through the tlgr CLI (MTProto) with JSON output and background webhooks.
 - [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ![★](https://img.shields.io/github/stars/mnfst/llm-gateway?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - TypeScript LLM gateway providing an endpoint compatible with the Anthropic and OpenAI APIs, with fallback tiers, per-key spending limits, and request logging.
+- [automatio-co/agent-skills](https://github.com/automatio-co/agent-skills) ![★](https://img.shields.io/github/stars/automatio-co/agent-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Skill that hands web research to a separate Automatio agent and brings back its written answer (needs an API key).
 
 ### CLI Configuration Tools
 
