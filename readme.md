@@ -603,6 +603,7 @@ Resources for mastering Claude skills and understanding best practices.
 - [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) ![★](https://img.shields.io/github/stars/anthropics/prompt-eng-interactive-tutorial?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Anthropic's official interactive prompt-engineering course with hands-on Jupyter notebooks from basics to advanced.
 - [anthropics/courses](https://github.com/anthropics/courses) ![★](https://img.shields.io/github/stars/anthropics/courses?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Anthropic's official educational course collection covering the API, prompt engineering, evaluations, and tool use.
 - [ericbuess/claude-code-docs](https://github.com/ericbuess/claude-code-docs) ![★](https://img.shields.io/github/stars/ericbuess/claude-code-docs?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Local, auto-updating mirror of the official Claude Code documentation exposed through a `/docs` command.
+- [whereisdw/claude-code-breaking-changes](https://github.com/whereisdw/claude-code-breaking-changes) ![★](https://img.shields.io/github/stars/whereisdw/claude-code-breaking-changes?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Auto-updated ledger of Claude Code breaking changes, deprecations, and CLI limit updates synced every 6 hours from official releases, paired with [The Late Edition](https://lidnight.app/en/intel/coding/) live feed.
 
 ---
 
