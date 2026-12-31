@@ -259,6 +259,7 @@ Orchestrate multiple Claude agents to work together on complex tasks.
 
 - [anton-abyzov/specwithcode](https://github.com/anton-abyzov/specwithcode) ![★](https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Desktop app where a coordinator splits a goal into Claude Code, Codex and Copilot worker threads in separate git worktrees, with fallback to another signed-in provider at a usage limit.
 - [AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon) ![★](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Claude Code plugin for autonomous research that treats prompt engineering as engineering; 18 roles with 230.6 KiB of prompts run research across more than 10 fields.
+- [langwatch/kanban-code](https://github.com/langwatch/kanban-code) ![★](https://img.shields.io/github/stars/langwatch/kanban-code?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Kanban board for macOS and Windows that runs several Claude Code sessions in parallel, one card per session with its git worktree and pull request.
 
 ### Parallel Processing
 
