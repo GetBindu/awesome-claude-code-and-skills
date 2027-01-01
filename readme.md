@@ -511,6 +511,8 @@ Utilities and tools to enhance your Claude workflow.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) ![★](https://img.shields.io/github/stars/daniel3303/Equibles?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Self-hosted, open-source financial data MCP server: SEC filings, XBRL financials, 13F holdings, insider and congressional trades, short interest, FRED series and daily prices across 64 tools.
 - [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) ![★](https://img.shields.io/github/stars/cocoindex-io/cocoindex-code?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - AST-based semantic code search for coding agents with tree-sitter chunks, local or cloud embeddings in sqlite-vec and incremental re-indexing, via the `ccc` CLI, a skill, an MCP server and a Claude Code plugin.
 
+- [cushmachine/anr](https://github.com/cushmachine/anr) ![★](https://img.shields.io/github/stars/cushmachine/anr?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Agent Native Registry: zero-auth remote Streamable HTTP Meta-MCP (`https://agentnativeregistry.com/api/mcp`, 12 tools, ~1,369 upfront tokens) and installable `SKILL.md` indexing 1,450+ APIs and MCP servers scored 0–100 on live probes, `/llms.txt`, and MCP token bloat, plus live URL auditing.
+
 ### API & Integration Tools
 
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) ![★](https://img.shields.io/github/stars/router-for-me/CLIProxyAPI?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Go-based wrapper exposing Gemini CLI, Claude Code, Codex, and Qwen Code as an OpenAI-compatible API.
