@@ -350,6 +350,7 @@ Skills for marketing professionals, content creators, and growth teams.
 - [ASOScan/aso-skills](https://github.com/ASOScan/aso-skills) ![★](https://img.shields.io/github/stars/ASOScan/aso-skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - 9 MIT-licensed skills with a router that bring ASOScan (https://asoscan.com), a complete App Store Optimization platform for the App Store and Google Play (also in the web dashboard, the ChatGPT app and the MCP server), into Claude: keyword research, daily ranks, keyword opportunities, competitor keywords, metadata audit and review insights.
 - [magichourhq/skills](https://github.com/magichourhq/skills) ![★](https://img.shields.io/github/stars/magichourhq/skills?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - Official MIT-licensed AI video, image, and audio workflow skills for Claude Code, Codex, and other agents via the Magic Hour MCP server or API (API key required for generation).
 
+- [ahang008/ah-xhs-cover-title](https://github.com/ahang008/ah-xhs-cover-title) ![★](https://img.shields.io/github/stars/ahang008/ah-xhs-cover-title?style=flat-square&label=%E2%98%85&color=yellow&labelColor=24292e) - MIT-licensed Chinese short-video and social post (Xiaohongshu, Douyin, Bilibili, YouTube) title and 3-line cover copy generator routing 8 hook frameworks, 6 content tracks, and 85 traceable case formulas (`SKILL.md` + bundled `data/` references, zero external API keys).
 ---
 
 ## Domain-Specific Skills
